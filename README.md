@@ -97,6 +97,10 @@ Included templates (in `src/mcp_server/templates/`)
 
 ---
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/devroopsaha744-texmcp).
+
 ## Integration with Claude Desktop (quick)
 
 Recommended: use the `fastmcp` CLI installer which will set things up to run from the project directory and use the project venv.
